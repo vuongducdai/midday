@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1400" height="1050" viewBox="0 0 1400 1050" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#64748b"/>
+    </marker>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3b82f6"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10b981"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#8b5cf6"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-color="#00000020"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1400" height="1050" fill="#0f172a"/>
+
+  <!-- Title -->
+  <text x="700" y="36" text-anchor="middle" font-size="22" font-weight="700" fill="#f1f5f9" letter-spacing="1">Midday — System Architecture</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: CLIENTS (row 1) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <text x="30" y="78" font-size="11" fill="#64748b" font-weight="600" letter-spacing="2">CLIENTS</text>
+  <line x1="30" y1="83" x2="1370" y2="83" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Dashboard -->
+  <rect x="120" y="95" width="160" height="72" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="200" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#93c5fd">Dashboard</text>
+  <text x="200" y="134" text-anchor="middle" font-size="10" fill="#60a5fa">Next.js 15 · React 19</text>
+  <text x="200" y="149" text-anchor="middle" font-size="10" fill="#60a5fa">Vercel (multi-region)</text>
+
+  <!-- Website -->
+  <rect x="340" y="95" width="160" height="72" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="420" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#93c5fd">Website</text>
+  <text x="420" y="134" text-anchor="middle" font-size="10" fill="#60a5fa">Next.js 15 · MDX</text>
+  <text x="420" y="149" text-anchor="middle" font-size="10" fill="#60a5fa">Vercel · Marketing</text>
+
+  <!-- Desktop -->
+  <rect x="560" y="95" width="160" height="72" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="640" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#93c5fd">Desktop App</text>
+  <text x="640" y="134" text-anchor="middle" font-size="10" fill="#60a5fa">Tauri 2 · React 19</text>
+  <text x="640" y="149" text-anchor="middle" font-size="10" fill="#60a5fa">macOS / Windows</text>
+
+  <!-- Docs -->
+  <rect x="780" y="95" width="160" height="72" rx="10" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="860" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#93c5fd">Docs</text>
+  <text x="860" y="134" text-anchor="middle" font-size="10" fill="#60a5fa">Developer Docs</text>
+  <text x="860" y="149" text-anchor="middle" font-size="10" fill="#60a5fa">Static Site</text>
+
+  <!-- External API Consumers -->
+  <rect x="1000" y="95" width="160" height="72" rx="10" fill="#1c2a1c" stroke="#4ade80" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1080" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#86efac">External Clients</text>
+  <text x="1080" y="134" text-anchor="middle" font-size="10" fill="#6ee7b7">OpenAPI / REST</text>
+  <text x="1080" y="149" text-anchor="middle" font-size="10" fill="#6ee7b7">3rd-party integrations</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- ARROWS: Clients → API -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Dashboard → API -->
+  <line x1="200" y1="167" x2="200" y2="205" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrow-blue)" stroke-dasharray="5,3"/>
+  <line x1="200" y1="260" x2="460" y2="260" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#arrow-blue)" stroke-dasharray="5,3"/>
+  <!-- Website → API -->
+  <line x1="420" y1="167" x2="420" y2="215" stroke="#3b82f6" stroke-width="1.2" marker-end="url(#arrow-blue)" stroke-dasharray="5,3"/>
+  <line x1="420" y1="215" x2="470" y2="215" stroke="#3b82f6" stroke-width="1.2" stroke-dasharray="5,3"/>
+  <!-- Desktop → API -->
+  <line x1="640" y1="167" x2="560" y2="250" stroke="#3b82f6" stroke-width="1.2" marker-end="url(#arrow-blue)" stroke-dasharray="5,3"/>
+  <!-- External → API -->
+  <line x1="1000" y1="131" x2="720" y2="245" stroke="#4ade80" stroke-width="1.2" marker-end="url(#arrow-green)" stroke-dasharray="5,3"/>
+
+  <!-- Labels on arrows -->
+  <rect x="245" y="225" width="60" height="16" rx="3" fill="#1e293b"/>
+  <text x="275" y="236" text-anchor="middle" font-size="9" fill="#93c5fd">tRPC / REST</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: BACKEND CORE (row 2) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <text x="30" y="228" font-size="11" fill="#64748b" font-weight="600" letter-spacing="2">BACKEND CORE</text>
+  <line x1="30" y1="233" x2="1370" y2="233" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- API Server -->
+  <rect x="380" y="245" width="200" height="90" rx="10" fill="#2d1b4e" stroke="#8b5cf6" stroke-width="2" filter="url(#shadow)"/>
+  <text x="480" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#c4b5fd">API Server</text>
+  <text x="480" y="288" text-anchor="middle" font-size="10" fill="#a78bfa">Hono · tRPC · Bun</text>
+  <text x="480" y="303" text-anchor="middle" font-size="10" fill="#a78bfa">Fly.io · Port :3003</text>
+  <text x="480" y="318" text-anchor="middle" font-size="10" fill="#a78bfa">OpenAPI · Scalar Docs</text>
+
+  <!-- Engine -->
+  <rect x="680" y="245" width="200" height="90" rx="10" fill="#1a2e1a" stroke="#10b981" stroke-width="2" filter="url(#shadow)"/>
+  <text x="780" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#6ee7b7">Engine Service</text>
+  <text x="780" y="288" text-anchor="middle" font-size="10" fill="#34d399">Cloudflare Workers</text>
+  <text x="780" y="303" text-anchor="middle" font-size="10" fill="#34d399">Hono · Wrangler</text>
+  <text x="780" y="318" text-anchor="middle" font-size="10" fill="#34d399">AI · Search · Storage</text>
+
+  <!-- Arrow API → Engine -->
+  <line x1="580" y1="290" x2="678" y2="290" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <rect x="602" y="278" width="54" height="14" rx="3" fill="#1e293b"/>
+  <text x="629" y="289" text-anchor="middle" font-size="9" fill="#94a3b8">HTTP · Hono</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: ASYNC / JOBS (row 3) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <text x="30" y="368" font-size="11" fill="#64748b" font-weight="600" letter-spacing="2">ASYNC / BACKGROUND JOBS</text>
+  <line x1="30" y1="373" x2="1370" y2="373" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Jobs box -->
+  <rect x="200" y="385" width="620" height="110" rx="10" fill="#1e1a2e" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="510" y="408" text-anchor="middle" font-size="13" font-weight="700" fill="#fcd34d">Trigger.dev — Background Jobs (packages/jobs)</text>
+
+  <!-- Job pills -->
+  <!-- Row 1 -->
+  <rect x="218" y="420" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="277" y="434" text-anchor="middle" font-size="9.5" fill="#fbbf24">Bank Sync / Connect</text>
+
+  <rect x="348" y="420" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="407" y="434" text-anchor="middle" font-size="9.5" fill="#fbbf24">Invoice Generate / Send</text>
+
+  <rect x="478" y="420" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="537" y="434" text-anchor="middle" font-size="9.5" fill="#fbbf24">Transactions Import</text>
+
+  <rect x="608" y="420" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="667" y="434" text-anchor="middle" font-size="9.5" fill="#fbbf24">Document Process / AI</text>
+
+  <!-- Row 2 -->
+  <rect x="218" y="452" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="277" y="466" text-anchor="middle" font-size="9.5" fill="#fbbf24">Inbox Sync / Match</text>
+
+  <rect x="348" y="452" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="407" y="466" text-anchor="middle" font-size="9.5" fill="#fbbf24">Team Onboard (drip)</text>
+
+  <rect x="478" y="452" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="537" y="466" text-anchor="middle" font-size="9.5" fill="#fbbf24">Notifications / Email</text>
+
+  <rect x="608" y="452" width="118" height="22" rx="5" fill="#292010"/>
+  <text x="667" y="466" text-anchor="middle" font-size="9.5" fill="#fbbf24">Exchange Rates Sync</text>
+
+  <!-- Cron label -->
+  <text x="510" y="490" text-anchor="middle" font-size="9.5" fill="#92400e">⏰ 5 scheduled cron tasks: bank-sync, invoice-check, rates, no-match, inbox-sync</text>
+
+  <!-- Arrow API → Jobs -->
+  <line x1="480" y1="335" x2="480" y2="383" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5,3"/>
+  <rect x="433" y="352" width="94" height="14" rx="3" fill="#1e293b"/>
+  <text x="480" y="362" text-anchor="middle" font-size="9" fill="#fcd34d">tasks.trigger() / batch</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: DATA STORES (row 4) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <text x="30" y="528" font-size="11" fill="#64748b" font-weight="600" letter-spacing="2">DATA STORES</text>
+  <line x1="30" y1="533" x2="1370" y2="533" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Supabase / Postgres -->
+  <rect x="120" y="545" width="200" height="85" rx="10" fill="#0f2d1f" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="220" y="570" text-anchor="middle" font-size="13" font-weight="700" fill="#6ee7b7">Supabase / Postgres</text>
+  <text x="220" y="587" text-anchor="middle" font-size="10" fill="#34d399">Drizzle ORM · Migrations</text>
+  <text x="220" y="602" text-anchor="middle" font-size="10" fill="#34d399">Auth · Storage · Realtime</text>
+  <text x="220" y="617" text-anchor="middle" font-size="10" fill="#34d399">Multi-region (fra/iad/sfo)</text>
+
+  <!-- Redis / Cache -->
+  <rect x="360" y="545" width="170" height="85" rx="10" fill="#2d1515" stroke="#ef4444" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="445" y="570" text-anchor="middle" font-size="13" font-weight="700" fill="#fca5a5">Redis Cache</text>
+  <text x="445" y="587" text-anchor="middle" font-size="10" fill="#f87171">API key caching</text>
+  <text x="445" y="602" text-anchor="middle" font-size="10" fill="#f87171">User / team sessions</text>
+  <text x="445" y="617" text-anchor="middle" font-size="10" fill="#f87171">Replication cache</text>
+
+  <!-- Typesense Search -->
+  <rect x="570" y="545" width="170" height="85" rx="10" fill="#1a1a2e" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="655" y="570" text-anchor="middle" font-size="13" font-weight="700" fill="#a5b4fc">Typesense</text>
+  <text x="655" y="587" text-anchor="middle" font-size="10" fill="#818cf8">Full-text search</text>
+  <text x="655" y="602" text-anchor="middle" font-size="10" fill="#818cf8">Transaction indexing</text>
+  <text x="655" y="617" text-anchor="middle" font-size="10" fill="#818cf8">Engine integration</text>
+
+  <!-- Cloudflare R2 / KV -->
+  <rect x="780" y="545" width="170" height="85" rx="10" fill="#1a2e1a" stroke="#10b981" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="865" y="570" text-anchor="middle" font-size="13" font-weight="700" fill="#6ee7b7">CF R2 / KV</text>
+  <text x="865" y="587" text-anchor="middle" font-size="10" fill="#34d399">Object storage (R2)</text>
+  <text x="865" y="602" text-anchor="middle" font-size="10" fill="#34d399">KV — config cache</text>
+  <text x="865" y="617" text-anchor="middle" font-size="10" fill="#34d399">mTLS certs (Teller)</text>
+
+  <!-- Arrows to data stores -->
+  <line x1="480" y1="495" x2="220" y2="543" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="480" y1="495" x2="445" y2="543" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="780" y1="310" x2="865" y2="543" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="780" y1="335" x2="655" y2="543" stroke="#64748b" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: EXTERNAL SERVICES (row 5) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <text x="30" y="660" font-size="11" fill="#64748b" font-weight="600" letter-spacing="2">EXTERNAL SERVICES</text>
+  <line x1="30" y1="665" x2="1370" y2="665" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Banking Providers -->
+  <rect x="50" y="678" width="210" height="115" rx="10" fill="#1c1c2e" stroke="#6366f1" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="155" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#a5b4fc">Banking Providers</text>
+  <text x="155" y="716" text-anchor="middle" font-size="10" fill="#818cf8">Plaid (US / Canada)</text>
+  <text x="155" y="731" text-anchor="middle" font-size="10" fill="#818cf8">GoCardless (EU)</text>
+  <text x="155" y="746" text-anchor="middle" font-size="10" fill="#818cf8">Teller (US · mTLS)</text>
+  <text x="155" y="761" text-anchor="middle" font-size="10" fill="#818cf8">Enable Banking</text>
+  <text x="155" y="776" text-anchor="middle" font-size="10" fill="#818cf8">Exchange Rates API</text>
+
+  <!-- AI Providers -->
+  <rect x="290" y="678" width="210" height="115" rx="10" fill="#2d1b2d" stroke="#d946ef" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="395" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#f0abfc">AI Providers</text>
+  <text x="395" y="716" text-anchor="middle" font-size="10" fill="#e879f9">OpenAI (chat / embeddings)</text>
+  <text x="395" y="731" text-anchor="middle" font-size="10" fill="#e879f9">Mistral AI</text>
+  <text x="395" y="746" text-anchor="middle" font-size="10" fill="#e879f9">Google Gemini (docs)</text>
+  <text x="395" y="761" text-anchor="middle" font-size="10" fill="#e879f9">CF Workers AI (Llama 3.3)</text>
+  <text x="395" y="776" text-anchor="middle" font-size="10" fill="#e879f9">LangChain</text>
+
+  <!-- Email & Comms -->
+  <rect x="530" y="678" width="190" height="115" rx="10" fill="#1a2530" stroke="#0ea5e9" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="625" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#7dd3fc">Email &amp; Comms</text>
+  <text x="625" y="716" text-anchor="middle" font-size="10" fill="#38bdf8">Resend (transactional)</text>
+  <text x="625" y="731" text-anchor="middle" font-size="10" fill="#38bdf8">Gmail OAuth (googleapis)</text>
+  <text x="625" y="746" text-anchor="middle" font-size="10" fill="#38bdf8">Outlook (MSAL / Graph)</text>
+  <text x="625" y="761" text-anchor="middle" font-size="10" fill="#38bdf8">React Email templates</text>
+  <text x="625" y="776" text-anchor="middle" font-size="10" fill="#38bdf8">Slack integration</text>
+
+  <!-- Payments / Analytics -->
+  <rect x="750" y="678" width="190" height="115" rx="10" fill="#221a10" stroke="#f59e0b" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="845" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#fcd34d">Payments &amp; Analytics</text>
+  <text x="845" y="716" text-anchor="middle" font-size="10" fill="#fbbf24">Polar (subscriptions)</text>
+  <text x="845" y="731" text-anchor="middle" font-size="10" fill="#fbbf24">OpenPanel (analytics)</text>
+  <text x="845" y="746" text-anchor="middle" font-size="10" fill="#fbbf24">Sentry (error tracking)</text>
+  <text x="845" y="761" text-anchor="middle" font-size="10" fill="#fbbf24">Baselime (serverless)</text>
+  <text x="845" y="776" text-anchor="middle" font-size="10" fill="#fbbf24">GitHub Actions (CI/CD)</text>
+
+  <!-- Auth -->
+  <rect x="970" y="678" width="190" height="115" rx="10" fill="#0f1f2e" stroke="#0ea5e9" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1065" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#7dd3fc">Auth</text>
+  <text x="1065" y="716" text-anchor="middle" font-size="10" fill="#38bdf8">Supabase Auth</text>
+  <text x="1065" y="731" text-anchor="middle" font-size="10" fill="#38bdf8">JWT (Jose)</text>
+  <text x="1065" y="746" text-anchor="middle" font-size="10" fill="#38bdf8">OAuth 2.0</text>
+  <text x="1065" y="761" text-anchor="middle" font-size="10" fill="#38bdf8">(banks, email, etc.)</text>
+
+  <!-- Arrows: API/Jobs → external services -->
+  <line x1="480" y1="495" x2="155" y2="676" stroke="#6366f1" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="480" y1="495" x2="395" y2="676" stroke="#d946ef" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="480" y1="495" x2="625" y2="676" stroke="#0ea5e9" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="480" y1="495" x2="845" y2="676" stroke="#f59e0b" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <line x1="480" y1="335" x2="1065" y2="676" stroke="#0ea5e9" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LAYER: SHARED PACKAGES (right panel) -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <rect x="1185" y="55" width="190" height="730" rx="12" fill="#111827" stroke="#334155" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1280" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#94a3b8" letter-spacing="1">SHARED PACKAGES</text>
+  <text x="1280" y="97" text-anchor="middle" font-size="9" fill="#475569">packages/*</text>
+
+  <!-- package pills -->
+  <rect x="1200" y="108" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="122" text-anchor="middle" font-size="9.5" fill="#cbd5e1">db — Drizzle ORM · schema</text>
+
+  <rect x="1200" y="134" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="148" text-anchor="middle" font-size="9.5" fill="#cbd5e1">supabase — auth · storage</text>
+
+  <rect x="1200" y="160" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="174" text-anchor="middle" font-size="9.5" fill="#cbd5e1">ui — Shadcn · Radix UI</text>
+
+  <rect x="1200" y="186" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="200" text-anchor="middle" font-size="9.5" fill="#cbd5e1">cache — Redis client</text>
+
+  <rect x="1200" y="212" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="226" text-anchor="middle" font-size="9.5" fill="#cbd5e1">jobs — Trigger.dev tasks</text>
+
+  <rect x="1200" y="238" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="252" text-anchor="middle" font-size="9.5" fill="#cbd5e1">invoice — PDF · QR · editor</text>
+
+  <rect x="1200" y="264" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="278" text-anchor="middle" font-size="9.5" fill="#cbd5e1">documents — OCR · AI</text>
+
+  <rect x="1200" y="290" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="304" text-anchor="middle" font-size="9.5" fill="#cbd5e1">inbox — Gmail · Outlook</text>
+
+  <rect x="1200" y="316" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="330" text-anchor="middle" font-size="9.5" fill="#cbd5e1">email — React Email</text>
+
+  <rect x="1200" y="342" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="356" text-anchor="middle" font-size="9.5" fill="#cbd5e1">notifications — orchestration</text>
+
+  <rect x="1200" y="368" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="382" text-anchor="middle" font-size="9.5" fill="#cbd5e1">encryption — secrets</text>
+
+  <rect x="1200" y="394" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="408" text-anchor="middle" font-size="9.5" fill="#cbd5e1">engine-client — HTTP client</text>
+
+  <rect x="1200" y="420" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="434" text-anchor="middle" font-size="9.5" fill="#cbd5e1">categories — taxonomy</text>
+
+  <rect x="1200" y="446" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="460" text-anchor="middle" font-size="9.5" fill="#cbd5e1">events — OpenPanel SDK</text>
+
+  <rect x="1200" y="472" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="486" text-anchor="middle" font-size="9.5" fill="#cbd5e1">import — CSV transforms</text>
+
+  <rect x="1200" y="498" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="512" text-anchor="middle" font-size="9.5" fill="#cbd5e1">app-store — Slack app</text>
+
+  <rect x="1200" y="524" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="538" text-anchor="middle" font-size="9.5" fill="#cbd5e1">location — geo / currency</text>
+
+  <rect x="1200" y="550" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="564" text-anchor="middle" font-size="9.5" fill="#cbd5e1">logger — Pino structured</text>
+
+  <rect x="1200" y="576" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="590" text-anchor="middle" font-size="9.5" fill="#cbd5e1">utils — formatters · helpers</text>
+
+  <rect x="1200" y="602" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="616" text-anchor="middle" font-size="9.5" fill="#cbd5e1">desktop-client — Tauri bridge</text>
+
+  <rect x="1200" y="628" width="160" height="20" rx="4" fill="#1e293b"/>
+  <text x="1280" y="642" text-anchor="middle" font-size="9.5" fill="#cbd5e1">tsconfig — TS configs</text>
+
+  <!-- Monorepo tooling -->
+  <text x="1280" y="670" text-anchor="middle" font-size="10" fill="#64748b" font-weight="600">MONOREPO TOOLING</text>
+  <rect x="1200" y="678" width="160" height="20" rx="4" fill="#162032"/>
+  <text x="1280" y="692" text-anchor="middle" font-size="9.5" fill="#7dd3fc">Turborepo · Bun · Biome</text>
+  <rect x="1200" y="704" width="160" height="20" rx="4" fill="#162032"/>
+  <text x="1280" y="718" text-anchor="middle" font-size="9.5" fill="#7dd3fc">TypeScript 5.9 · Manypkg</text>
+  <rect x="1200" y="730" width="160" height="20" rx="4" fill="#162032"/>
+  <text x="1280" y="744" text-anchor="middle" font-size="9.5" fill="#7dd3fc">pnpm workspaces</text>
+
+  <!-- Arrow from packages to API/Engine -->
+  <line x1="1185" y1="290" x2="983" y2="290" stroke="#334155" stroke-width="1.2" marker-end="url(#arrow)" stroke-dasharray="4,3"/>
+  <rect x="1055" y="279" width="78" height="14" rx="3" fill="#1e293b"/>
+  <text x="1094" y="289" text-anchor="middle" font-size="9" fill="#64748b">imported by apps</text>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LEGEND -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <rect x="50" y="825" width="1100" height="80" rx="10" fill="#111827" stroke="#1e293b" stroke-width="1"/>
+  <text x="600" y="847" text-anchor="middle" font-size="11" font-weight="700" fill="#64748b" letter-spacing="1">LEGEND</text>
+
+  <rect x="80" y="858" width="14" height="14" rx="3" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="100" y="869" font-size="10" fill="#93c5fd">Frontend / Client App</text>
+
+  <rect x="220" y="858" width="14" height="14" rx="3" fill="#2d1b4e" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="240" y="869" font-size="10" fill="#c4b5fd">API / Backend Service</text>
+
+  <rect x="360" y="858" width="14" height="14" rx="3" fill="#1e1a2e" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="380" y="869" font-size="10" fill="#fcd34d">Background Jobs</text>
+
+  <rect x="490" y="858" width="14" height="14" rx="3" fill="#0f2d1f" stroke="#10b981" stroke-width="1.5"/>
+  <text x="510" y="869" font-size="10" fill="#6ee7b7">Data Store</text>
+
+  <rect x="600" y="858" width="14" height="14" rx="3" fill="#1c1c2e" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="620" y="869" font-size="10" fill="#a5b4fc">External Service</text>
+
+  <line x1="730" y1="862" x2="760" y2="862" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="770" y="869" font-size="10" fill="#94a3b8">tRPC / REST call</text>
+
+  <line x1="870" y1="862" x2="900" y2="862" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="910" y="869" font-size="10" fill="#94a3b8">Job trigger</text>
+
+  <line x1="990" y1="862" x2="1020" y2="862" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="1030" y="869" font-size="10" fill="#94a3b8">Internal HTTP</text>
+
+  <!-- Footer -->
+  <text x="700" y="940" text-anchor="middle" font-size="10" fill="#334155">midday — open-source financial platform · turborepo monorepo · 6 apps · 23 shared packages · 42 background tasks</text>
+</svg>
